@@ -1,4 +1,4 @@
-# Recommendations in Keras using triplet loss
+# endsmart   Recommendations in Keras using triplet loss
 
 _Note_: a much richer set of neural network recommender models is available as [Spotlight](https://github.com/maciejkula/spotlight).
 
